@@ -1,0 +1,19 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Build
+build/
+dist/
+
+# Logs
+logs/
+*.log
+
+# macOS
+.DS_Store
