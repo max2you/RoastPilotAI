@@ -1,0 +1,12 @@
+{
+  "name": "Brazil Santos Natural",
+  "batch_kg": 4.0,
+  "charge_bt": 215,
+  "events": {
+    "charge": { "time": 0, "bt": 215 },
+    "tp": { "time": 90, "bt": 100 },
+    "dry_end": { "time": 300, "bt": 155 },
+    "first_crack": { "time": 570, "bt": 197 },
+    "drop": { "time": 702, "bt": 217 }
+  }
+}

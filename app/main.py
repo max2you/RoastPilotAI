@@ -1,9 +1,9 @@
-from PySide6.QtWidgets import QApplication, QLabel
+from PySide6.QtWidgets import QApplication
+from ui.dashboard import Dashboard
 
 app = QApplication([])
 
-label = QLabel("☕ RoastPilot AI Alpha")
-label.resize(500,120)
-label.show()
+window = Dashboard()
+window.show()
 
 app.exec()
